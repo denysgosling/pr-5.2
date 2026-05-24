@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quotes Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Про Батьківщину та патріотизм. Про рідну мову, українську пісню</h2>
+
+    <div class="button-group">
+        <button onclick="showQuote(22)">Олександр Олесь</button>
+        <button onclick="showQuote(30)">Г. Сковорода</button>
+        <button onclick="showQuote(11)">Т. Шевченко</button>
+        <button onclick="showQuote(12)">Д. Павличко</button>
+        <button onclick="showQuote(13)">Л. Костенко</button>
+    </div>
+
+    <script>
+        // Dictionary holding the quotes corresponding to each author ID
+        const authorQuotes = {
+            22: "Для всіх ти мертва і смішна, Для всіх ти бідна і нещасна,Моя Україно пре-красна, Пісень і волі сторона.",
+            30: "Безперервно думай, щоб пізнати себе",
+            11: "В своїй хаті своя й правда, І сила, і воля.",
+            12: "Вітчизна — ось і альфа, і омега!",
+            13: "Нації вмирають не від інфаркту. Спочатку їм відбирає мову."
+        };
+
+        // Function to display the alert window with the selected quote
+        function showQuote(authorId) {
+            alert(authorQuotes[authorId]);
+        }
+    </script>
+
+</body>
+</html>
